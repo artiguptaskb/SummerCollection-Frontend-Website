@@ -7,11 +7,11 @@ A modern and responsive website developed using **HTML5, CSS3, JavaScript, and B
 
 ### 🖥️ Desktop View
 
-![Desktop Website Preview](screenshots/summer-collection-screenshot.jpg)
+![Desktop Website Preview](screenshot/summer-collection-screenshot.jpg)
 
 ### 📱 Mobile View
 
-![Mobile Website Preview](screenshots/Screenshot-mob-device.jpg)
+![Mobile Website Preview](screenshot/Screenshot-mob-device.jpg)
 
 ## 📌 About the Project
 
